@@ -70,7 +70,7 @@
 
 "use client";
 
-import { Card } from "@/components/ui/card";
+import { Card } from "@/app/components/ui/card";
 import { CreateFoodDialog } from "./_components/CreateFoodDialog";
 import { useEffect, useState } from "react";
 import { FoodCard } from "./_components/FoodCard";

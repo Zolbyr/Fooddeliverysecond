@@ -1,4 +1,4 @@
-import { Card } from "@/components/ui/card";
+import { Card } from "@/app/components/ui/card";
 import { Pencil } from "lucide-react";
 import Image from "next/image";
 

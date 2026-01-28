@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Button } from "@/components/ui/button";
+import { Button } from "@/app/components/ui/button";
 import { useRouter } from "next/navigation";
 import { Plus } from "lucide-react";
 import FoodModal from "./selectfoodsection";
@@ -42,14 +42,14 @@ export default function SaladSection() {
 
   return (
     <div className="flex flex-col pt-20 bg-gray-700">
-      <Button
-        variant="link"
-        className="text-2xl font-bold mb-6 self-start ml-10 text-white"
-      >
-        Salads
-      </Button>
       <div className="w-screen min-h-screen text-white">
-        <div className="flex justify-center ">
+        <div className="flex items-center flex-col">
+          <Button
+            variant="link"
+            className="text-2xl font-bold mb-6 self-start ml-40 text-white"
+          >
+            Salads
+          </Button>
           <div className="grid grid-cols-3 gap-6">
             {salads.map((food) => (
               <div
